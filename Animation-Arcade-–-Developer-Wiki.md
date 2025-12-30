@@ -201,7 +201,7 @@ All checks must pass before a pull request can be merged.
 2. Clone the fork:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/Animation-Arcade.git
+git clone https://github.com/Shoaib232002/Animation-Arcade.git
 cd Animation-Arcade
 nvm use
 npm install
