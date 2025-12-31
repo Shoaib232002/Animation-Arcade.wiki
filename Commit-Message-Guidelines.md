@@ -25,3 +25,7 @@ feat(animation): add bounce effect on hover
 | `refactor` | Code changes that neither fix a bug nor add a feature |
 | `test` | Adding or updating tests |
 | `chore` | Maintenance tasks, tooling, or dependencies |
+
+
+➡️ Next: **[Pre-commit Validation](Pre-commit-Validation)**      
+⬅️ Back to **[Wiki Home](Home)**
