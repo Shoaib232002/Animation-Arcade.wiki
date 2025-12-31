@@ -26,5 +26,5 @@ Ensure the following tools are installed on your system:
 curl -fsSL https://raw.githubusercontent.com/nvm-sh/nvm/master/install.sh | bash
 ```
 
-➡️ Next: **[Development Workflow](Development Workflow)**  
+➡️ Next: **[Development Workflow](Development-Workflow)**  
 ⬅️ Back to **[Wiki Home](Home)**
