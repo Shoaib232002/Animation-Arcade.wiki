@@ -34,3 +34,8 @@ If **any step fails**, the commit is blocked.
 ```bash
 npm run lint
 npm test
+
+```
+
+➡️ Next: **[Continuous Integration](Continuous-Integration)**       
+⬅️ Back to **[Wiki Home](Home)**
