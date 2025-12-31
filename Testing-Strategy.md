@@ -30,3 +30,8 @@ describe('sum utility', () => {
     expect(sum(2, 3)).toBe(5);
   });
 });
+
+```
+
+➡️ Next: **[Commit Message Guidelines](Commit-Message-Guidelines)**     
+⬅️ Back to **[Wiki Home](Home)**
