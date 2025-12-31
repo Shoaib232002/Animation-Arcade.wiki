@@ -24,3 +24,7 @@ Ensure the following tools are installed on your system:
 #### Linux / macOS
 ```bash
 curl -fsSL https://raw.githubusercontent.com/nvm-sh/nvm/master/install.sh | bash
+```
+
+➡️ Next: **[Development Workflow](Development)**  
+⬅️ Back to **[Wiki Home](Home)**
