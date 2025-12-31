@@ -1,4 +1,4 @@
-# 🧪 Testing Strategy
+# Testing Strategy
 
 This page explains the **testing approach and standards** used in the **Animation Arcade** project to ensure reliability and maintainability.
 
