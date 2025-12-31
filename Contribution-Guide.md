@@ -19,7 +19,7 @@ This page outlines the **official contribution process** for the **Animation Arc
 ## Fork & Clone
 
 ```bash
-git clone [https://github.com/<Shoaib232002>/Animation-Arcade.git](https://github.com/Shoaib232002/Animation-Arcade.git)
+git clone https://github.com/<Shoaib232002>/Animation-Arcade.git
 cd Animation-Arcade
 ```      
 ⬅️ Back to **[Wiki Home](Home)**
