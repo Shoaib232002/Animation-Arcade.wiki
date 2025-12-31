@@ -16,7 +16,6 @@ This wiki is the **central navigation hub** for all development, contribution, a
 | **[Pre-commit Validation](Pre-commit-Validation)** | Automated checks executed before every commit |
 | **[Continuous Integration](Continuous-Integration)** | CI/CD pipeline using GitHub Actions |
 | **[Contribution Guide](Contribution-Guide)** | Step-by-step guide to contributing code |
-| **[Troubleshooting](Troubleshooting)** | Common issues and their solutions |
 
 ---
 
