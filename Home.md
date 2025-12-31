@@ -1,4 +1,4 @@
-# 🎮 Animation Arcade – Developer Wiki
+# Animation Arcade – Developer Wiki
 
 Welcome to the **Animation Arcade Developer Wiki**.  
 This wiki is the **central navigation hub** for all development, contribution, and CI/CD documentation related to the project.
